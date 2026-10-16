@@ -9,10 +9,6 @@ Web development project
   <a href="https://myturnlonelines-ctrl.github.io/JamesPortfolio/"><strong>View Live Site</strong></a>
 </p>
 
-<p align="center">
-  <img src="images/preview.png" alt="Portfolio preview" width="700">
-</p>
-
 ## About
 
 My course project for CATSU | CICT | BSCS. It shows both sides of my work: computer science (code, logic, systems) and freelance creative design (branding, video editing, motion graphics).
