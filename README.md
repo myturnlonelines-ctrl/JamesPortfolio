@@ -39,7 +39,6 @@ JamesPortfolio/
 │   └── script.js
 ├── images/
 │   ├── profile-placeholder.svg
-│   └── preview.png
 └── README.md
 ```
 
