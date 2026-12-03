@@ -1,0 +1,698 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>James Trilles — Developer &amp; Creative Designer</title>
+    <meta
+      name="description"
+      content="Portfolio of James Trilles, a BSCS student and freelance creative designer working across code, branding, and motion."
+    />
+    <link
+      rel="canonical"
+      href="https://myturnlonelines-ctrl.github.io/JamesPortfolio/"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="James Trilles — Developer &amp; Creative Designer"
+    />
+    <meta
+      property="og:description"
+      content="Portfolio of James Trilles, a BSCS student and freelance creative designer working across code, branding, and motion."
+    />
+    <meta
+      property="og:url"
+      content="https://myturnlonelines-ctrl.github.io/JamesPortfolio/"
+    />
+    <meta name="twitter:card" content="summary" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231B1D1B'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='28' fill='%23EEF0E9'%3EJ%3Ctspan fill='%23D98C2B'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      try {
+        if (localStorage.getItem('theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header" id="siteHeader">
+      <div class="wrap header-row">
+        <a class="wordmark" href="#intro">JamesPortfolio</a>
+        <div class="header-controls">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+            title="Toggle color theme"
+          >
+            <svg
+              class="theme-icon theme-icon-moon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg
+              class="theme-icon theme-icon-sun"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4"></circle>
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"
+              ></path>
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="navToggle"
+            aria-expanded="false"
+            aria-controls="siteNav"
+          >
+            <span class="nav-toggle-bar" aria-hidden="true"></span>
+            <span class="visually-hidden" id="navToggleLabel">Open menu</span>
+          </button>
+        </div>
+        <nav id="siteNav" class="site-nav" aria-label="Primary">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#work">Work</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="intro" class="hero wrap">
+        <p class="hero-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          Open to freelance design &amp; junior dev / internship roles
+        </p>
+        <h1>Building on screen,<br />whether it compiles or renders.</h1>
+        <p class="hero-lede">
+          I'm James Trilles — a Computer Science student and freelance creative
+          designer. By day, code and logic; by night, brand systems, edits, and
+          motion. This is where both sides of that work live.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">View selected work</a>
+          <a class="btn btn-secondary" href="#contact">Start a conversation</a>
+        </div>
+      </section>
+
+      <section id="about" class="about wrap">
+        <div class="about-grid">
+          <figure class="about-photo">
+            <!-- Replace profile-placeholder.svg with your headshot (e.g. profile.jpg) and update the alt text -->
+            <img
+              src="profile-placeholder.svg"
+              alt="Placeholder portrait of James Trilles"
+              width="480"
+              height="560"
+            />
+          </figure>
+          <div class="about-copy">
+            <h2>Two disciplines, one process</h2>
+            <p>
+              I'm a BSCS student at Catanduanes State University, currently in my
+              second year, studying data structures, software fundamentals, and
+              how systems are put together. Outside of class, I run a small
+              freelance practice covering graphic design, branding, video
+              editing, and motion graphics.
+            </p>
+            <p>
+              The two sides feed each other more than people expect. Debugging a
+              program and refining a rough cut both come down to the same habit:
+              look closely, find what's not working, and fix it without breaking
+              everything else.
+            </p>
+            <dl class="facts">
+              <div>
+                <dt>Studying</dt>
+                <dd>BSCS, 2nd year</dd>
+              </div>
+              <div>
+                <dt>Freelancing</dt>
+                <dd>Upwork &amp; Local Clients</dd>
+              </div>
+              <div>
+                <dt>Based in</dt>
+                <dd>Philippines</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="skills wrap">
+        <h2>What I work with</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Development</h3>
+            <ul class="chip-list">
+              <li>HTML &amp; CSS</li>
+              <li>JavaScript</li>
+              <li>C++</li>
+              <li>Java</li>
+              <li>Git</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Design &amp; Motion</h3>
+            <ul class="chip-list">
+              <li>Photoshop</li>
+              <li>Illustrator</li>
+              <li>Premiere Pro</li>
+              <li>After Effects</li>
+              <li>Figma</li>
+              <li>Canva</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="work wrap">
+        <div class="work-header">
+          <h2>Selected projects</h2>
+          <div
+            class="filter-bar"
+            role="group"
+            aria-label="Filter projects by discipline"
+          >
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="dev"
+              aria-pressed="false"
+            >
+              Development
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="design"
+              aria-pressed="false"
+            >
+              Design &amp; Motion
+            </button>
+          </div>
+        </div>
+        <p class="visually-hidden" id="filterStatus" aria-live="polite"></p>
+
+        <div class="project-grid" id="projectGrid">
+          <!-- Swap .project-thumb SVG blocks for real <img> project screenshots or thumbnails when ready -->
+          <article class="project-card" data-category="design">
+            <div class="project-thumb" aria-hidden="true">
+              <svg viewBox="0 0 320 180" fill="none">
+                <rect width="320" height="180" fill="var(--paper)" />
+                <circle
+                  cx="116"
+                  cy="90"
+                  r="42"
+                  stroke="var(--amber-dark)"
+                  stroke-width="2"
+                />
+                <circle cx="116" cy="90" r="18" fill="var(--amber)" />
+                <rect
+                  x="178"
+                  y="60"
+                  width="86"
+                  height="12"
+                  rx="2"
+                  fill="var(--ink)"
+                />
+                <rect
+                  x="178"
+                  y="82"
+                  width="64"
+                  height="8"
+                  rx="2"
+                  fill="var(--line)"
+                />
+                <rect
+                  x="178"
+                  y="98"
+                  width="74"
+                  height="8"
+                  rx="2"
+                  fill="var(--line)"
+                />
+                <rect
+                  x="178"
+                  y="118"
+                  width="24"
+                  height="10"
+                  rx="2"
+                  fill="var(--teal)"
+                />
+                <rect
+                  x="208"
+                  y="118"
+                  width="24"
+                  height="10"
+                  rx="2"
+                  fill="var(--amber)"
+                />
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Brand Identity, Local Café</h3>
+              <p>
+                Logo, packaging, and a small style guide built in Illustrator so
+                the client's team could keep it consistent after handoff.
+              </p>
+              <div class="project-footer">
+                <p class="project-tags">Branding · Illustrator</p>
+                <button
+                  type="button"
+                  class="project-detail-btn"
+                  data-project="cafe-brand"
+                >
+                  Case study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="design">
+            <div class="project-thumb" aria-hidden="true">
+              <svg viewBox="0 0 320 180" fill="none">
+                <rect width="320" height="180" fill="var(--paper)" />
+                <rect
+                  x="126"
+                  y="22"
+                  width="68"
+                  height="112"
+                  rx="8"
+                  stroke="var(--ink)"
+                  stroke-width="2"
+                  fill="var(--paper-raised)"
+                />
+                <polygon points="154,68 154,90 173,79" fill="var(--amber)" />
+                <rect
+                  x="44"
+                  y="148"
+                  width="232"
+                  height="10"
+                  rx="3"
+                  fill="var(--line)"
+                />
+                <rect
+                  x="64"
+                  y="148"
+                  width="92"
+                  height="10"
+                  rx="3"
+                  fill="var(--teal)"
+                />
+                <rect
+                  x="172"
+                  y="148"
+                  width="54"
+                  height="10"
+                  rx="3"
+                  fill="var(--amber)"
+                />
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Promo Edit for a Product Launch</h3>
+              <p>
+                60-second vertical edit cut in Premiere Pro, with motion titles
+                built in After Effects for a social launch.
+              </p>
+              <div class="project-footer">
+                <p class="project-tags">Video · After Effects</p>
+                <button
+                  type="button"
+                  class="project-detail-btn"
+                  data-project="promo-edit"
+                >
+                  Case study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="dev">
+            <div class="project-thumb" aria-hidden="true">
+              <svg viewBox="0 0 320 180" fill="none">
+                <rect width="320" height="180" fill="var(--paper)" />
+                <rect
+                  x="42"
+                  y="28"
+                  width="236"
+                  height="124"
+                  rx="6"
+                  stroke="var(--line)"
+                  stroke-width="1.5"
+                  fill="var(--paper-raised)"
+                />
+                <circle cx="58" cy="44" r="4" fill="var(--amber)" />
+                <circle cx="72" cy="44" r="4" fill="var(--teal)" />
+                <circle cx="86" cy="44" r="4" fill="var(--line)" />
+                <line
+                  x1="42"
+                  y1="58"
+                  x2="278"
+                  y2="58"
+                  stroke="var(--line)"
+                  stroke-width="1"
+                />
+                <rect
+                  x="62"
+                  y="74"
+                  width="120"
+                  height="12"
+                  rx="2"
+                  fill="var(--ink)"
+                />
+                <rect
+                  x="62"
+                  y="94"
+                  width="176"
+                  height="8"
+                  rx="2"
+                  fill="var(--line)"
+                />
+                <rect
+                  x="62"
+                  y="110"
+                  width="140"
+                  height="8"
+                  rx="2"
+                  fill="var(--line)"
+                />
+                <rect
+                  x="62"
+                  y="128"
+                  width="64"
+                  height="12"
+                  rx="2"
+                  fill="var(--teal)"
+                />
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Portfolio Site (this one)</h3>
+              <p>
+                Static site built from scratch with semantic HTML, hand-written
+                CSS custom properties, and vanilla JavaScript — deployed via
+                GitHub Actions.
+              </p>
+              <div class="project-footer">
+                <p class="project-tags">HTML · CSS · JavaScript</p>
+                <div class="project-links">
+                  <button
+                    type="button"
+                    class="project-detail-btn"
+                    data-project="portfolio-site"
+                  >
+                    Case study
+                  </button>
+                  <a
+                    class="project-ext-link"
+                    href="https://github.com/myturnlonelines-ctrl/JamesPortfolio"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Code
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="design">
+            <div class="project-thumb" aria-hidden="true">
+              <svg viewBox="0 0 320 180" fill="none">
+                <rect width="320" height="180" fill="var(--paper)" />
+                <rect
+                  x="48"
+                  y="36"
+                  width="102"
+                  height="108"
+                  rx="4"
+                  fill="var(--paper-raised)"
+                  stroke="var(--line)"
+                  stroke-width="1.5"
+                />
+                <rect
+                  x="170"
+                  y="36"
+                  width="102"
+                  height="48"
+                  rx="4"
+                  fill="var(--paper-raised)"
+                  stroke="var(--teal)"
+                  stroke-width="1.5"
+                />
+                <rect
+                  x="170"
+                  y="96"
+                  width="102"
+                  height="48"
+                  rx="4"
+                  fill="var(--paper-raised)"
+                  stroke="var(--amber)"
+                  stroke-width="1.5"
+                />
+                <rect
+                  x="64"
+                  y="54"
+                  width="56"
+                  height="10"
+                  rx="2"
+                  fill="var(--ink)"
+                />
+                <rect
+                  x="64"
+                  y="72"
+                  width="70"
+                  height="7"
+                  rx="2"
+                  fill="var(--line)"
+                />
+                <rect
+                  x="64"
+                  y="86"
+                  width="60"
+                  height="7"
+                  rx="2"
+                  fill="var(--line)"
+                />
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3>Freelance Client Set, Upwork</h3>
+              <p>
+                Ongoing design requests for freelance clients — social
+                templates, simple decks, and quick brand refreshes in Canva and
+                Figma.
+              </p>
+              <div class="project-footer">
+                <p class="project-tags">Design · Figma · Canva</p>
+                <button
+                  type="button"
+                  class="project-detail-btn"
+                  data-project="upwork-set"
+                >
+                  Case study
+                </button>
+              </div>
+            </div>
+          </article>
+          <!-- Add future CS / coding projects here with data-category="dev" -->
+        </div>
+
+        <p class="work-note">
+          More case studies and coding repositories are added as client and
+          software projects wrap up.
+        </p>
+      </section>
+
+      <section id="contact" class="contact wrap">
+        <div class="contact-card">
+          <h2>Start a conversation</h2>
+          <p>
+            Open to freelance design work and to hearing about internship or
+            junior developer opportunities. Reach out directly through any of
+            these.
+          </p>
+          <ul class="contact-links">
+            <li class="contact-item-with-action">
+              <a
+                class="contact-link"
+                href="mailto:trilles.james.timajo@gmail.com"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                    <path d="M3 7l9 6 9-6"></path>
+                  </svg>
+                </span>
+                <span class="contact-text">
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value"
+                    >trilles.james.timajo@gmail.com</span
+                  >
+                </span>
+              </a>
+              <button
+                type="button"
+                class="copy-btn"
+                id="copyEmailBtn"
+                data-copy="trilles.james.timajo@gmail.com"
+                aria-label="Copy email address"
+              >
+                Copy
+              </button>
+            </li>
+            <li>
+              <a
+                class="contact-link"
+                href="https://www.upwork.com/freelancers/~017e74860a9ea0509b?mp_source=share"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M8 9v6M8 9a3 3 0 013 3M16 9v3a3 3 0 11-3-3"></path>
+                  </svg>
+                </span>
+                <span class="contact-text">
+                  <span class="contact-label">Upwork</span>
+                  <span class="contact-value">View freelance profile</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="contact-link"
+                href="https://github.com/myturnlonelines-ctrl"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="contact-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"
+                    ></path>
+                  </svg>
+                </span>
+                <span class="contact-text">
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">myturnlonelines-ctrl</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+          <p class="visually-hidden" id="copyStatus" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer wrap">
+      <p>
+        &copy; 2026 James Trilles. Built by hand with HTML, CSS, and vanilla
+        JavaScript.
+      </p>
+    </footer>
+
+    <dialog
+      id="projectDialog"
+      class="project-dialog"
+      aria-labelledby="dialogTitle"
+    >
+      <div class="dialog-inner">
+        <div class="dialog-header">
+          <p class="dialog-kicker" id="dialogTags"></p>
+          <button
+            type="button"
+            class="dialog-close"
+            id="dialogClose"
+            aria-label="Close case study"
+          >
+            &times;
+          </button>
+        </div>
+        <h2 id="dialogTitle"></h2>
+        <p class="dialog-summary" id="dialogSummary"></p>
+        <dl class="dialog-meta">
+          <div>
+            <dt>Role</dt>
+            <dd id="dialogRole"></dd>
+          </div>
+          <div>
+            <dt>Tools</dt>
+            <dd id="dialogTools"></dd>
+          </div>
+        </dl>
+        <div class="dialog-deliverables">
+          <h3>Highlights &amp; Deliverables</h3>
+          <ul id="dialogList"></ul>
+        </div>
+        <div class="dialog-actions" id="dialogActions"></div>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
